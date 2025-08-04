@@ -36,10 +36,10 @@ A simple backend application simulating an e-commerce platform. Built with **Spr
 
 H2 Database Console
 
-URL: http://localhost:8080/h2-console
-JDBC URL: jdbc:h2:mem:ecommerce
-Username: sa
-Password: (leave blank)
+- URL: http://localhost:8080/h2-console
+- JDBC URL: jdbc:h2:mem:ecommerce
+- Username: sa
+- Password: (leave blank)
 
 How to Run the Project
 
